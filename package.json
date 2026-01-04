@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/msnraju/business-central-webhooks#readme",
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "httpntlm": "^1.7.7"
   }
 }
